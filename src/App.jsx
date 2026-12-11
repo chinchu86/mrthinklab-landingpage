@@ -132,13 +132,13 @@ function App() {
 
       <section className="pricing">
         <div className="pricingCard">
-          <div className="eyebrow">Launch Offer</div>
+          <div className="eyebrow">Monthly Subscription</div>
           <h2>Ladder Premium</h2>
-          <p className="price">$7.50 first month</p>
-          <p className="then">Then $15/month. Cancel anytime.</p>
+          <p className="price">$7.99/month</p>
+          <p className="then">Billed monthly. Cancel anytime.</p>
           <p className="value">
             A single private tutoring session can cost $30–$40 or more.
-            Ladder provides personalized thinking coaching for just $15/month, with up to 3 guided sessions per day.
+            Ladder provides personalized thinking coaching for just $7.99/month, with up to 3 guided sessions per day.
           </p>
           <ul>
             <li>Up to 3 personalized coaching sessions per day</li>
